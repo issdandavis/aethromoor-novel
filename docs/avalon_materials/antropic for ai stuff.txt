@@ -1,4 +1,3 @@
-antropic for ai stuff 
+antropic for ai stuff
 https://console.anthropic.com/dashboard
-REMOVED-ANTHROPIC-KEY-2
-
+Anthropic API key removed. Set ANTHROPIC_API_KEY in your environment instead of committing secrets to the repo.
