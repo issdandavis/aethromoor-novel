@@ -1,2 +1,5 @@
-OPENAI_API_KEY=REMOVED-OPENAI-KEY
-ANTHROPIC_API_KEY=REMOVED-ANTHROPIC-KEY-1
+REDACTED
+
+This file previously contained plaintext provider API keys.
+Do not store provider keys or credentials in this repository.
+Use local environment variables or a secrets manager instead.
